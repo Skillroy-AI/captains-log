@@ -1,0 +1,22 @@
+{
+  "name": "captains-log",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Summarize your Claude Code work history: what got done, and the human<->AI collaboration moments worth telling",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "list": "tsx src/cli.ts list",
+    "summarize": "tsx src/cli.ts summarize",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "commander": "^13.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
